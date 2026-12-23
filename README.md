@@ -164,4 +164,4 @@ Chọn cách đơn giản nhất hợp với tài liệu. Nhóm muốn đổi th
 
 ## Chưa làm trong lần này
 
-Theo tài liệu: file SQL, cài SQL Server, ORM, đăng ký tài khoản, thanh toán online, phiếu nhập (lưu lịch sử), nhà xuất bản, trang cho khách mua online.
+Theo tài liệu: file SQL, cài SQL Server, ORM, đăng ký tài khoản, thanh toán online, phiếu nhập (lưu lịch sử), nhà xuất bản, trang cho khách mua online..
