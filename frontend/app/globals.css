@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-be-vietnam), ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif;
+
+  /* Màu nhấn: xanh lá đậm */
+  --color-brand-50: #f0f7f3;
+  --color-brand-100: #dbede2;
+  --color-brand-200: #b7dbc6;
+  --color-brand-300: #86c09f;
+  --color-brand-600: #1f7a4d;
+  --color-brand-700: #17633e;
+  --color-brand-800: #124f32;
+  --color-brand-900: #0d3b25;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #f5f6f5;
+  color: #1f2a24;
+}
+
+/* Số trong bảng: chữ số cùng độ rộng để cột tiền thẳng hàng */
+.so {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Ẩn nút tăng giảm mặc định của ô số */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* In hóa đơn: chỉ in vùng #vung-in */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #vung-in,
+  #vung-in * {
+    visibility: visible;
+  }
+  #vung-in {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+    padding: 0;
+    box-shadow: none;
+    border: 0;
+  }
+  .khong-in {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}
